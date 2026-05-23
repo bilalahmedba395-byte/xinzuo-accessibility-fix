@@ -36,6 +36,40 @@
   background-color: var(--xinzuo-accent) !important;
   color: var(--xinzuo-accent-text) !important;
 }
+
+/* ==========================================================================
+   Accessibility Fix — Visible Keyboard Focus States
+   WCAG 2.1 AA focus visibility improvement for navigation and CTA controls
+   ========================================================================== */
+
+/* Mobile drawer navigation links */
+.menu-drawer__navigation a:focus-visible,
+
+/* Mobile drawer buttons */
+.menu-drawer__navigation button:focus-visible,
+
+/* Header icons (cart, search, menu) */
+.header__icon:focus-visible,
+
+/* Hero CTA buttons */
+.hero-cta-button:focus-visible,
+
+/* Bundle builder CTA */
+.bundle-cta:focus-visible {
+
+    outline: 3px solid #FFD380 !important;
+    outline-offset: 3px;
+    border-radius: 4px;
+
+    box-shadow:
+      0 0 0 2px rgba(0, 0, 0, 0.85),
+      0 0 0 4px rgba(255, 211, 128, 0.35);
+
+    transition:
+      outline-offset 0.15s ease,
+      box-shadow 0.15s ease;
+}
+
 .hero-cta-button:hover {
   background-color: var(--xinzuo-accent-hover) !important;
   color: var(--xinzuo-accent-text) !important;
